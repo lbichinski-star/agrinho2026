@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroForte Sustentável - Portal de Conteúdo e Boas Práticas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo">AgroForte<span>Sustentável</span></div>
+        <nav>
+            <a href="#manifesto">Manifesto</a>
+            <a href="#conhecimento">Hub Técnico</a>
+            <a href="#casos">Casos de Sucesso</a>
+            <a href="#calculadora" class="btn-nav">Calculadora</a>
+        </nav>
+    </header>
+
+    <section class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Agro Forte, Futuro Sustentável</h1>
+            <p>O equilíbrio exato entre a alta produtividade agrícola e a preservação do meio ambiente.</p>
+            <a href="#calculadora" class="cta-button">Simular Diagnóstico da Propriedade</a>
+        </div>
+    </section>
+
+    <section id="manifesto" class="section-container">
+        <h2>1. Manifesto: Produtividade e Conservação Codependentes</h2>
+        <div class="manifesto-box">
+            <p>
+                A segurança alimentar global exige uma produção agrícola robusta e de alta performance. No entanto, o verdadeiro "Agro Forte" compreende que a estabilidade económica a longo prazo depende diretamente da integridade dos ecossistemas. O solo, a água e a biodiversidade não são barreiras ao crescimento, mas sim os ativos biológicos mais valiosos do produtor rural moderno.
+            </p>
+        </div>
+    </section>
+
+    <section id="conhecimento" class="section-container">
+        <h2>2. Hub de Conhecimento e Práticas Técnicas</h2>
+        <p class="section-intro">Explore as metodologias científicas que estão a redefinir a sustentabilidade no campo:</p>
+        
+        <div class="grid-content">
+            <div class="card-pilar">
+                <div class="card-image pilar-ap"></div>
+                <h3>Agricultura de Precisão (AP)</h3>
+                <p>Uso direcionado de sensores de solo, mapeamento por drones e sistemas GPS de orientação de tratores para gestão fina das áreas de cultivo.</p>
+                <ul>
+                    <li>Aplicação de insumos em taxa variável.</li>
+                    <li>Otimização hídrica e redução de desperdício químico.</li>
+                </ul>
+            </div>
+
+            <div class="card-pilar">
+                <div class="card-image pilar-rotacao"></div>
+                <h3>Rotação de Culturas</h3>
+                <p>Alternância planeada de espécies vegetais na mesma área de cultivo para preservar a estabilidade nutricional e biológica do ecossistema.</p>
+                <ul>
+                    <li>Fixação biológica de nitrogénio por leguminosas.</li>
+                    <li>Interrupção natural do ciclo de pragas e doenças.</li>
+                </ul>
+            </div>
+
+            <div class="card-pilar">
+                <div class="card-image pilar-ilpf"></div>
+                <h3>Sistema ILPF</h3>
+                <p>Integração dos componentes agrícolas, pecuários e florestais num modelo sinérgico de rotação e consórcio produtivo.</p>
+                <ul>
+                    <li>Conforto térmico e bem-estar animal sob áreas florestais.</li>
+                    <li>Sequestro ativo de carbono com diversificação de receita.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="casos" class="section-container">
+        <h2>3. Histórias de Sucesso (Casos Reais)</h2>
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Propriedade / Bioma</th>
+                        <th>Desafio Crítico</th>
+                        <th>Solução Sustentável</th>
+                        <th>Resultado Económico e Ambiental</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Fazenda Boa Vista</strong><br>Cerrado / Mato Grosso</td>
+                        <td>Degradação avançada das pastagens e solo de baixa fertilidade.</td>
+                        <td>Implementação de pastagem consorciada e introdução do sistema ILPF.</td>
+                        <td>Aumento de 25% na produtividade da soja e certificação de Carne Carbono Neutro.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Estância Alvorada</strong><br>Mata Atlântica / Minas Gerais</td>
+                        <td>Escassez hídrica sistemática nos períodos de estiagem.</td>
+                        <td>Sensores IoT de humidade associados a rega automatizada de precisão.</td>
+                        <td>Redução de 40% no consumo de água e valorização do café via selos sustentáveis.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section id="calculadora" class="section-container bg-light">
+        <div class="calculator-wrapper">
+            <h2>4. Ferramenta Interativa: Calculadora AgroSustentável</h2>
+            <p>Insira as métricas da sua propriedade para obter recomendações técnicas imediatas.</p>
+            
+            <form id="agroForm" onsubmit="event.preventDefault();">
+                <div class="form-group">
+                    <label for="areaProp">Área Total da Propriedade (em Hectares):</label>
+                    <input type="number" id="areaProp" placeholder="Ex: 250" required min="1">
+                </div>
+
+                <div class="form-group">
+                    <label for="bioma">Bioma de Localização:</label>
+                    <select id="bioma" required>
+                        <option value="">Selecione o bioma...</option>
+                        <option value="amazonia">Amazónia</option>
+                        <option value="cerrado">Cerrado</option>
+                        <option value="mata_atlantica">Mata Atlântica</option>
+                        <option value="outros">Outros Biomas</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="atividade">Atividade Agrícola Principal:</label>
+                    <select id="atividade" required>
+                        <option value="">Selecione a atividade...</option>
+                        <option value="graos">Grãos / Lavouras Anuais</option>
+                        <option value="pecuaria">Pecuária de Corte ou Leite</option>
+                        <option value="policultura">Policultura / Hortifrúti</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="desafio">Principal Desafio Atual:</label>
+                    <select id="desafio" required>
+                        <option value="">Selecione o maior obstáculo...</option>
+                        <option value="insumos">Altos custos com fertilizantes/defensivos</option>
+                        <option value="solo">Degradação da estrutura ou erosão do solo</option>
+                        <option value="agua">Escassez hídrica / Custos de rega</option>
+                    </select>
+                </div>
+
+                <button type="button" class="btn-submit" onclick="calcularDiretrizes()">Gerar Relatório Sustentável</button>
+            </form>
+
+            <div id="resultadoCalc" class="result-box hidden">
+                <h3>📊 Diagnóstico Preliminar da Propriedade</h3>
+                <div class="result-content">
+                    <p><strong>Exigência Estimada de Reserva Legal:</strong> <span id="reservaLegal">--</span></p>
+                    <p><strong>Recomendação Técnica Prioritária:</strong> <span id="recomendacaoTecnica">--</span></p>
+                    <p><strong>Prática de Futuro Sugerida:</strong> <span id="praticaFuturo">--</span></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <p>&copy; 2026 AgroForte Sustentável. Todos os direitos reservados. Promovendo a harmonia entre o campo e a natureza.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
